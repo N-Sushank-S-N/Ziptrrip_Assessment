@@ -1,0 +1,31 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    padding:40px;
+}
+
+.container{
+    display:flex;
+    border:2px solid black;
+}
+
+.box{
+    border:1px solid black;
+    padding:20px;
+    text-align:center;
+}
+
+.fixed{
+    width:100px;
+    background:#f8d7da;
+}
+
+.middle{
+    flex:1;
+    background:#d4edda;
+}
