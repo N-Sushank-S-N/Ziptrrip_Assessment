@@ -1,7 +1,4 @@
-# Question 4 - CSS Selectors
-
 ## Given HTML
-
 ```html
 01 <div id="container">
 02     <div class="box"></div>
@@ -43,7 +40,6 @@ The `.box` selector selects every element whose class is `box`.
 
 ### Why it selects these lines
 This selector selects any element with class `box` that is inside a `div`.
-
 - Line 2 is inside the container div.
 - Line 6 is inside another div.
 - Line 10 is also a div with class `box`.

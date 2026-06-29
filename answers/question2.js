@@ -15,7 +15,6 @@ function reverseString2(str) {
 
     return reversed;
 }
-
 console.log("----- Method 2 -----");
 console.log(reverseString2("Bhaskara"));
 
